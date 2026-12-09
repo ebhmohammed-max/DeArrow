@@ -9,3 +9,5 @@ tmp/
 .DS_Store
 ci/data.json
 test-results
+# CTR FORGE working output
+ctrforge/out/
