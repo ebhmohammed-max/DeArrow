@@ -1,0 +1,36 @@
+{
+  "base": "../art/t06.png",
+  "layers": [
+    {
+      "text": "FROM",
+      "font": "Anton",
+      "size": 9,
+      "x": 0.045,
+      "y": 0.16,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.3,
+      "line_gap": 0.02
+    },
+    {
+      "text": "SCOTLAND",
+      "font": "Anton",
+      "size": 12.5,
+      "x": 0.045,
+      "y": 0.27,
+      "anchor": "nw",
+      "fill": "#FFE100",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T06_scotland"
+}

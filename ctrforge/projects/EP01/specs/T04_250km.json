@@ -1,0 +1,36 @@
+{
+  "base": "../art/t04.png",
+  "layers": [
+    {
+      "text": "250 KM",
+      "font": "Anton",
+      "size": 18,
+      "x": 0.045,
+      "y": 0.08,
+      "anchor": "nw",
+      "fill": "#FFE100",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.42,
+      "line_gap": 0.02
+    },
+    {
+      "text": "NO ROADS",
+      "font": "Poppins-ExtraBold",
+      "size": 5.8,
+      "x": 0.048,
+      "y": 0.42,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.005,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T04_250km"
+}

@@ -1,0 +1,21 @@
+{
+  "base": "../art/t02.png",
+  "layers": [
+    {
+      "text": "BENEATH",
+      "font": "Anton",
+      "size": 17,
+      "x": 0.045,
+      "y": 0.24,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.012,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.44,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T02_beneath"
+}

@@ -1,0 +1,36 @@
+{
+  "base": "../art/t10.png",
+  "layers": [
+    {
+      "text": "1,500",
+      "font": "Anton",
+      "size": 26,
+      "x": 0.045,
+      "y": 0.2,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.011,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.42,
+      "line_gap": 0.02
+    },
+    {
+      "text": "YEARS\nTO BUILD",
+      "font": "Anton",
+      "size": 7.6,
+      "x": 0.048,
+      "y": 0.58,
+      "anchor": "nw",
+      "fill": "#FF2D2D",
+      "stroke": "#000000",
+      "stroke_px": 0.006,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.34,
+      "line_gap": 0.0
+    }
+  ],
+  "name": "T10_1500_years"
+}

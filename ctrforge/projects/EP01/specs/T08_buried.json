@@ -1,0 +1,36 @@
+{
+  "base": "../art/t08.png",
+  "layers": [
+    {
+      "text": "BURIED",
+      "font": "Anton",
+      "size": 15,
+      "x": 0.045,
+      "y": 0.22,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    },
+    {
+      "text": "4,500 YEARS",
+      "font": "Poppins-ExtraBold",
+      "size": 5.8,
+      "x": 0.048,
+      "y": 0.44,
+      "anchor": "nw",
+      "fill": "#FFE100",
+      "stroke": "#000000",
+      "stroke_px": 0.005,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T08_buried"
+}

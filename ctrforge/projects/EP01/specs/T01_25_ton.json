@@ -1,0 +1,36 @@
+{
+  "base": "../art/t01.png",
+  "layers": [
+    {
+      "text": "25 TON",
+      "font": "Anton",
+      "size": 19,
+      "x": 0.045,
+      "y": 0.06,
+      "anchor": "nw",
+      "fill": "#FFE100",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.46,
+      "line_gap": 0.02
+    },
+    {
+      "text": "BUILT BY HAND",
+      "font": "Poppins-ExtraBold",
+      "size": 5.6,
+      "x": 0.048,
+      "y": 0.4,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.005,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.44,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T01_25_ton"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "B11_signature",
+  "base": "../art/t10.png",
+  "layers": [
+    {
+      "text": "ANAWARANAYA",
+      "font": "BebasNeue",
+      "size": 4.6,
+      "x": 0.045,
+      "y": 0.06,
+      "anchor": "nw",
+      "fill": "#E8E2D6",
+      "stroke": "#000000",
+      "stroke_px": 0.002,
+      "shadow": false,
+      "uppercase": true,
+      "max_w": 0.34,
+      "line_gap": 0.02
+    },
+    {
+      "text": "EP 01",
+      "font": "BebasNeue",
+      "size": 4.2,
+      "x": 0.045,
+      "y": 0.855,
+      "anchor": "nw",
+      "fill": "#FF2D2D",
+      "stroke": "#000000",
+      "stroke_px": 0.002,
+      "shadow": false,
+      "uppercase": true,
+      "max_w": 0.2,
+      "line_gap": 0.02
+    }
+  ]
+}

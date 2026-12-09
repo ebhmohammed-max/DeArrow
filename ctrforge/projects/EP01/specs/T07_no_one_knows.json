@@ -1,0 +1,36 @@
+{
+  "name": "T07_no_one_knows",
+  "base": "../art/t07b.png",
+  "layers": [
+    {
+      "text": "NO ONE\nKNOWS",
+      "font": "Anton",
+      "size": 15,
+      "x": 0.045,
+      "y": 0.1,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.011,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.0
+    },
+    {
+      "text": "4,500 YEARS LATER",
+      "font": "Poppins-ExtraBold",
+      "size": 5.2,
+      "x": 0.048,
+      "y": 0.62,
+      "anchor": "nw",
+      "fill": "#FFE100",
+      "stroke": "#000000",
+      "stroke_px": 0.005,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    }
+  ]
+}

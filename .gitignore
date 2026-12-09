@@ -11,3 +11,10 @@ ci/data.json
 test-results
 # CTR FORGE working output
 ctrforge/out/
+
+# CTR FORGE heavy binary outputs
+ctrforge/projects/*/art/
+ctrforge/projects/*/masters/
+ctrforge/projects/*/finals/
+ctrforge/projects/*/QA_Tests/
+ctrforge/projects/*/*.zip

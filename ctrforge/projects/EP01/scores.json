@@ -1,0 +1,184 @@
+{
+  "thumbnails": [
+    {
+      "id": "T01",
+      "name": "25 TON \u2014 Impossible Lift",
+      "scores": {
+        "one_second_clarity": 14,
+        "curiosity_gap": 13,
+        "emotional_pull": 9,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 10,
+        "concept_proof": 10,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T04",
+      "name": "250 KM \u2014 The Haul",
+      "scores": {
+        "one_second_clarity": 14,
+        "curiosity_gap": 13,
+        "emotional_pull": 9,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 9,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T03",
+      "name": "WHO? \u2014 Impossible Shadow",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 14,
+        "emotional_pull": 9,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 8,
+        "mobile_legibility": 9,
+        "concept_proof": 10,
+        "feed_distinctiveness": 8,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T09",
+      "name": "CALENDAR \u2014 Local Mechanic",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 13,
+        "emotional_pull": 8,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 10,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T02",
+      "name": "BENEATH \u2014 Buried Structures",
+      "scores": {
+        "one_second_clarity": 14,
+        "curiosity_gap": 13,
+        "emotional_pull": 8,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 8,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T06",
+      "name": "FROM SCOTLAND \u2014 Altar Stone",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 13,
+        "emotional_pull": 8,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 8,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T07",
+      "name": "NO ONE KNOWS \u2014 Genre Anchor",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 14,
+        "emotional_pull": 8,
+        "relevance_identity": 9,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 9,
+        "feed_distinctiveness": 8,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T08",
+      "name": "BURIED \u2014 4,500 Years",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 13,
+        "emotional_pull": 8,
+        "relevance_identity": 8,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 7,
+        "feed_distinctiveness": 8,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T05",
+      "name": "56 PITS \u2014 The Scan",
+      "scores": {
+        "one_second_clarity": 13,
+        "curiosity_gap": 13,
+        "emotional_pull": 7,
+        "relevance_identity": 8,
+        "contrast_hierarchy": 9,
+        "mobile_legibility": 9,
+        "concept_proof": 7,
+        "feed_distinctiveness": 9,
+        "channel_fit": 5,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    },
+    {
+      "id": "T10",
+      "name": "1,500 YEARS TO BUILD",
+      "scores": {
+        "one_second_clarity": 14,
+        "curiosity_gap": 11,
+        "emotional_pull": 8,
+        "relevance_identity": 8,
+        "contrast_hierarchy": 10,
+        "mobile_legibility": 9,
+        "concept_proof": 6,
+        "feed_distinctiveness": 10,
+        "channel_fit": 4,
+        "credibility_production": 5
+      },
+      "promise_payoff": "PASS (conditional)",
+      "transformation_test": "PASS"
+    }
+  ]
+}

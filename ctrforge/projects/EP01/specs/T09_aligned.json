@@ -1,0 +1,36 @@
+{
+  "base": "../art/t09.png",
+  "layers": [
+    {
+      "text": "CALENDAR",
+      "font": "Anton",
+      "size": 16,
+      "x": 0.045,
+      "y": 0.26,
+      "anchor": "nw",
+      "fill": "#FFFFFF",
+      "stroke": "#000000",
+      "stroke_px": 0.01,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.44,
+      "line_gap": 0.02
+    },
+    {
+      "text": "4,500 YEARS",
+      "font": "Poppins-ExtraBold",
+      "size": 5.8,
+      "x": 0.048,
+      "y": 0.48,
+      "anchor": "nw",
+      "fill": "#FFC24A",
+      "stroke": "#000000",
+      "stroke_px": 0.005,
+      "shadow": true,
+      "uppercase": true,
+      "max_w": 0.4,
+      "line_gap": 0.02
+    }
+  ],
+  "name": "T09_aligned"
+}
