@@ -1,0 +1,27 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p04_owlman.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T09_pitasakwala",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "උස මීටර් 32 · ඇස් දෙකක්",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "මිනිසෙක්ද",
+      "colour": "white"
+    },
+    {
+      "text": "දෙවියෙක්ද",
+      "colour": "white"
+    },
+    {
+      "text": "පිටසක්වළද?",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.18,
+  "fx": 0.66
+}

@@ -1,0 +1,27 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p03_hummingbird.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T02_katada",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "දිග මීටර් 93 · වසර 2,000",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "මේවා",
+      "colour": "white"
+    },
+    {
+      "text": "ඇන්දේ",
+      "colour": "white"
+    },
+    {
+      "text": "කාටද?",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.12,
+  "fx": 0.55
+}

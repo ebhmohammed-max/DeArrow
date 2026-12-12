@@ -1,0 +1,29 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p06_water.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T05_watura",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "පුකියෝ නාල තියෙනවා",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "වතුර",
+      "colour": "white"
+    },
+    {
+      "text": "සොයන්නද",
+      "colour": "white"
+    },
+    {
+      "text": "ඇන්දේ?",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.05,
+  "fx": 0.5,
+  "scrim": 0.9,
+  "scrim_reach": 0.62
+}

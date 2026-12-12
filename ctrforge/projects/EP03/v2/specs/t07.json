@@ -1,0 +1,29 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p09_research.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T07_vidandala_na",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "වසර 75ක පර්යේෂණ",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "රහස",
+      "colour": "white"
+    },
+    {
+      "text": "අදත්",
+      "colour": "white"
+    },
+    {
+      "text": "විසඳලා නෑ",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.06,
+  "scrim": 0.96,
+  "scrim_reach": 0.72,
+  "fx": 0.6
+}

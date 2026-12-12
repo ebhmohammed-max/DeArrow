@@ -1,0 +1,27 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p01_monkey.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T03_wadura",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "දිග මීටර් 90 · වසර 2,000",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "වඳුරා",
+      "colour": "white"
+    },
+    {
+      "text": "ඇන්දේ",
+      "colour": "white"
+    },
+    {
+      "text": "කවුද?",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.3,
+  "fx": 0.62
+}

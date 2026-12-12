@@ -1,0 +1,29 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p07_ai.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T06_303",
+  "kick_y": 86,
+  "kick_size": 32,
+  "kicker": "මාස 6ක් ඇතුළත",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "අලුත් රූප",
+      "colour": "white"
+    },
+    {
+      "text": "303ක්",
+      "colour": "gold"
+    },
+    {
+      "text": "හම්බුණා",
+      "colour": "white"
+    }
+  ],
+  "zoom": 1.18,
+  "fx": 0.5,
+  "scrim": 0.92,
+  "scrim_reach": 0.66
+}

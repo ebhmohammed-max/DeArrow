@@ -1,0 +1,4 @@
+# thumbnail tooling (no system Pillow / no Raqm build in the sandbox)
+pillow>=10.4
+uharfbuzz>=0.57
+freetype-py>=2.5

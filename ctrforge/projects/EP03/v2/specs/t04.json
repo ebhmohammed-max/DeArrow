@@ -1,0 +1,26 @@
+{
+  "src": "ctrforge/projects/EP03/v2/plates/p08_ground.png",
+  "out_dir": "ctrforge/projects/EP03/v2/kit",
+  "name": "EP03_T04_kohomada",
+  "kick_y": 86,
+  "kick_size": 30,
+  "kicker": "ගල් ඉවත් කරලා ඇඳපු",
+  "size": 118,
+  "pitch": 1.1,
+  "fit_width": 600,
+  "lines": [
+    {
+      "text": "මේක",
+      "colour": "white"
+    },
+    {
+      "text": "ඇන්දේ",
+      "colour": "white"
+    },
+    {
+      "text": "කොහොමද?",
+      "colour": "gold"
+    }
+  ],
+  "zoom": 1.0
+}
